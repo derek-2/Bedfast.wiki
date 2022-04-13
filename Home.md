@@ -1,1 +1,9 @@
 Welcome to the BreakfastnBed wiki!
+[Live Site!](https://github.com/derek-2/BreakfastnBed/wiki/MVP-List)
+
+# Design Docs
+- [MVP List](https://github.com/derek-2/BreakfastnBed/wiki/MVP-List)
+- [Database Schema]()
+- [Backend Routes]()
+- [Sample State]()
+- [Frontend Routes and Components]()
