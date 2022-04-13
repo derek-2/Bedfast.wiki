@@ -1,0 +1,5 @@
+- [MVP List](https://github.com/derek-2/BreakfastnBed/wiki/MVP-List)
+- [Database Schema](https://github.com/derek-2/BreakfastnBed/wiki/MVP-List)
+- [Backend Routes](https://github.com/derek-2/BreakfastnBed/wiki/MVP-List)
+- [Sample State](https://github.com/derek-2/BreakfastnBed/wiki/MVP-List)
+- [Frontend Routes and Components](https://github.com/derek-2/BreakfastnBed/wiki/MVP-List)
