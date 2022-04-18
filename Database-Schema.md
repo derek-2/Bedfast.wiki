@@ -9,8 +9,12 @@
 | `session_token`   | string    | not null, unique, indexed |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+- index on `email and session token, unique: true`
+- `has_many listings`
+- `has_many bookings`
+- `has_many reviews`
 
-# Reservations
+# Bookings
 | **column_name** | **data_type** | **details**               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | primary_key, not null |
@@ -18,13 +22,16 @@
 | `listing_id`  | integer   | not null, indexed     |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
+- index on `guest_id and listing_id`
+- `belongs_to user`
+- `belongs_to listing`
 
 # Listings
 | **column_name**    | **data_type** | **details**                        |
 |----------------|-----------|--------------------------------|
 | `id`             | integer   | primary_key, not null          |
 | `host_id`        | integer   | foreign_key, not null, indexed |
-| `location`       | string    | not null, unique               |
+| `location`       | string    | not null, unique, indexed      |
 | `check_in_date`  | date      | not null                       |
 | `check_out_date` | date      | not null                       |
 | `num_guests`     | integer   | not null                       |
@@ -34,6 +41,9 @@
 | `price`          | integer   | not null                       |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
+- index on `host_id`
+- index on `location, unique: true`
+- `belongs_to host`
 
 # Reviews
 | **column_name**    | **data_type** | **details**                        |
@@ -51,3 +61,6 @@
 | `value`          | float     | not null                       |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
+- index on `listing_id and guest_id`
+- `belongs_to guest`
+- `belongs_to listing`
