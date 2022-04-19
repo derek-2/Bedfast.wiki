@@ -1,0 +1,41 @@
+# Front End Routes
+- `/`
+    - Splash
+    - SearchBar
+        - CalendarComponent
+        - LocationComponent
+        - NumGuestsComponent
+    - NavBar
+        - TopNavBar
+        - ProfileMenu
+            - if logged in, show notifications, trips, host your home, account profile, and logout
+            - otherwise, show sign up / sign in
+- `/listings/:city`
+    - SearchFilterComponent
+    - MapComponent
+    - ListingIndex (filtered by city)
+        - ListingIndexItem
+            - ListingPhotosIndex
+                - ListingPhotosIndexItem
+- `/listings/show/:listingId`
+    - TopNav
+    - MapComponent
+    - ListingIndexItem
+        - ListingPhotosIndex
+            - ListingPhotoIndexItem
+    - BookingForm
+    - CalendarComponent
+    - ReviewComponent
+- `/users/show/:userId`
+    - TopRightNav
+    - UserProfileComponent
+    - ReviewComponent
+- `/users/:userId/edit`
+    - TopRightNav
+    - EditProfileForm
+- `/users/:userId/edit-photo`
+    - EditProfilePhotoForm
+- `/bookings`
+    - TopRightNav
+    - BookingsIndex
+        - BookingIndexItem
