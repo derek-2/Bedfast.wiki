@@ -6,4 +6,4 @@ Welcome to the BreakfastnBed wiki!
 - [Database Schema](https://github.com/derek-2/BreakfastnBed/wiki/Database-Schema)
 - [Backend Routes](https://github.com/derek-2/BreakfastnBed/wiki/Backend-Routes)
 - [Sample State](https://github.com/derek-2/BreakfastnBed/wiki/Sample-State)
-- [Frontend Routes and Components]()
+- [Frontend Routes and Components](https://github.com/derek-2/BreakfastnBed/wiki/Frontend-Routes)
