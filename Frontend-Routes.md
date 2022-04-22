@@ -2,40 +2,45 @@
 - `/`
     - Splash
     - SearchBar
-        - CalendarComponent
-        - LocationComponent
-        - NumGuestsComponent
+        - `CalendarComponent`
+        - `LocationComponent`
+        - `NumGuestsComponent`
+    - `RecommendationsComponent`
     - NavBar
-        - TopNavBar
-        - ProfileMenu
+        - `TopNavBar`
+        - `ProfileMenu`
             - if logged in, show notifications, trips, host your home, account profile, and logout
             - otherwise, show sign up / sign in
 - `/listings/:city`
-    - SearchFilterComponent
-    - MapComponent
-    - ListingIndex (filtered by city)
-        - ListingIndexItem
-            - ListingPhotosIndex
-                - ListingPhotosIndexItem
+    - `SearchFilterComponent`
+    - `MapComponent`
+    - `ListingIndex` (filtered by city)
+        - `ListingIndexItem`
+            - `ListingPhotosIndex`
+                - `ListingPhotosIndexItem`
 - `/listings/show/:listingId`
-    - TopNav
-    - MapComponent
-    - ListingIndexItem
-        - ListingPhotosIndex
-            - ListingPhotoIndexItem
-    - BookingForm
-    - CalendarComponent
-    - ReviewComponent
+    - `TopNav`
+    - `MapComponent`
+    - `ListingIndexItem`
+        - `ListingPhotosIndex`
+            - `ListingPhotoIndexItem`
+    - `BookingForm`
+    - `CalendarComponent`
+    - `ReviewComponent`
 - `/users/show/:userId`
-    - TopRightNav
-    - UserProfileComponent
-    - ReviewComponent
+    - `TopRightNav`
+    - `UserProfileComponent`
+    - `ReviewComponent`
 - `/users/:userId/edit`
-    - TopRightNav
-    - EditProfileForm
+    - `TopRightNav`
+    - `EditProfileForm`
 - `/users/:userId/edit-photo`
-    - EditProfilePhotoForm
+    - `EditProfilePhotoForm`
+- `/users/:userId/bookings`
+    - `UserBookingsIndex`
+        - `UserBookingsShowIndex`
+            - `UserBookingsShowIndexItem`
 - `/bookings`
-    - TopRightNav
-    - BookingsIndex
-        - BookingIndexItem
+    - `TopRightNav`
+    - `BookingsIndex`
+        - `BookingIndexItem`
