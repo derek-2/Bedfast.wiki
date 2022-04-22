@@ -28,8 +28,7 @@
             id: 1,
             hostId: 47,
             location: "123 street 123",
-            checkInDate: 1/11/1111,
-            checkOutDate: 1/12/1111,
+            availableDays: [1/11/1111,1/12/1111, 1/13/1111]
             numGuests: 2,
             numBeds: 2,
             numBaths: 1,
@@ -51,7 +50,9 @@
             checkIn: 3,
             value: 3
          }
-      }
+      },
+    },
+
 }
 
 ```
