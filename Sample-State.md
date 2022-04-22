@@ -20,7 +20,9 @@
             22: {
                id: 22,
                guestId: 2,
-               listingId: 1
+               listingId: 1,
+               startDate: 1/11/1111,
+               endDate: 1/12/1111
             }
          },
       listings: {
