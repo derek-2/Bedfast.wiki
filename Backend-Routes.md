@@ -12,7 +12,7 @@ Home Page
 - ``DELETE`` ``/api/session`` - logout user
 
 # Bookings
-- ``POST`` ``/api/bookings/:id`` - register a booking
+- ``POST`` ``/api/bookings/`` - register a booking
 - ``DELETE`` ``/api/bookings/:id`` - remove a booking
 - ``PATCH`` ``/api/bookings/:id`` - update booking
 - ``GET`` ``/api/bookings/:id`` - returns a specific booking
@@ -22,3 +22,7 @@ Home Page
 - ``POST`` ``/api/listings`` - add new listing
 - ``DELETE`` ``/api/listings/:id`` - remove a listing
 - ``PATCH`` ``/api/listings/:id`` - update an existing listing
+- `GET` `/api/listings/:searchTerm` - returns all listings that have the keyword search term
+- `GET` `/api/listings/:startDate` - returns listings that are available on this date
+- `GET` `/api/listings/:startDate/:endDate` - returns listings that are available from a specific time frame
+- `GET` `/api/listings/:numGuests` - returns all listings that can support numGuests
