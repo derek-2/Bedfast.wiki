@@ -52,7 +52,16 @@
          }
       },
     },
-
+    session: {
+        {currentUserId: 2}
+      },
+     errors: {
+        login: ['Invalid username/password combination']
+      },
+      ui: {
+        loading: true/false,
+        modal: true/false
+      }
 }
 
 ```
