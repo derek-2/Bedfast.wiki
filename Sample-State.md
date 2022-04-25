@@ -27,7 +27,7 @@
          },
       listings: {
          9000: {
-            id: 1,
+            id: 9000,
             hostId: 47,
             location: "123 street 123",
             availableDays: [1/11/1111,1/12/1111, 1/13/1111,...],
