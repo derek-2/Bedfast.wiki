@@ -1,5 +1,5 @@
 Welcome to the BreakfastnBed wiki!
-[Live Site!](https://github.com/derek-2/BreakfastnBed/wiki/MVP-List)
+[Live Site!](http://bedfast.herokuapp.com/#/)
 
 # Design Docs
 - [MVP List](https://github.com/derek-2/BreakfastnBed/wiki/MVP-List)
